@@ -5,6 +5,7 @@
 - The goal is to turn raw sales data into clear insights on products, brands, regions, and team performance.
 
 ## Dataset
+- <a https://github.com/peerashaik744-code/Data-Analysis-Dashboard/blob/main/Sales_Data.xlsx >
 - **File:** `Sales_Data.xlsx` with 3 sheets:
   - `Sales_Data`: 5,095 orders with order number, customer, date, status, product, category, brand, cost, sales, quantity, and assigned supervisor
   - `State_list`: 35 Indian states and union territories with state codes
